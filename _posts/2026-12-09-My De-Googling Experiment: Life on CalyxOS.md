@@ -1,6 +1,6 @@
 ---
 title: "My De-Googling Experiment: Life on CalyxOS"
-date: 2026-09-14
+date: 2026-12-09
 categories: Experiments
 layout: post
 excerpt_separator: <!--more-->
